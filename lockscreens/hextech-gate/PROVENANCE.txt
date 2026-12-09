@@ -1,0 +1,17 @@
+Hextech Gate - qylock lock skin for Ryoku
+
+Author: Braine-Ded
+License: MIT (code, shaders, spark.png); fonts under SIL OFL 1.1, see font/
+
+Every visual is drawn at runtime in QML and GLSL; the theme ships no raster
+artwork beyond a generated 64px particle sprite (spark.png). No third-party
+game art, logos, or proprietary fonts are included. Inspired by the hextech
+aesthetic of brass, art-deco geometry and blue crystal energy; it is fan work
+and is not affiliated with or endorsed by Riot Games.
+
+Fonts: Cinzel (The Cinzel Project Authors), Spectral (The Spectral Project
+Authors), both from github.com/google/fonts, SIL Open Font License 1.1.
+
+Shader sources ship beside their compiled .qsb; rebuild with build-shaders.sh.
+Preview media (assets/preview.webp, assets/shot-*.png) is catalogue media and is
+not installed with the runtime payload.

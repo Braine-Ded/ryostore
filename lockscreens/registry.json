@@ -187,6 +187,34 @@
       "manifestSha256": "1b0a2f1f99ad1bf0f0a0135b2e5363212017f27543ba30a3cbce83956abfc402"
     },
     {
+      "id": "hextech-gate",
+      "name": "Hextech Gate",
+      "version": "1.0.0",
+      "path": "lockscreens/hextech-gate",
+      "author": "Braine-Ded",
+      "upstream": "https://github.com/Ryoku-dev/ryostore/tree/main/lockscreens/hextech-gate",
+      "summary": "A brass hexcore that charges as you type.",
+      "description": "A reactive brass-and-hexite lock drawn live in QML and GLSL: counter-rotating rings cage a turning crystal over an abyssal hex lattice. Each keystroke lights a charge segment, throws sparks and ripples the lattice; a wrong password flares the core ember and shakes the cage, the right one opens the claws in a shockwave. Restart and shut down need a second press. Fan work inspired by the hextech look; ships no Riot art.",
+      "tags": [
+        "game",
+        "fantasy",
+        "animated",
+        "reactive",
+        "gold"
+      ],
+      "accent": "#0ac8b9",
+      "surface": "#010a13",
+      "preview": "assets/preview.webp",
+      "screenshots": [
+        "assets/shot-1.png",
+        "assets/shot-2.png"
+      ],
+      "manifest": "manifest.json",
+      "manifestSha256": "48a3eea8319c75cb832f1ed4df8d85ab35f1c7d592afda7078fd340d49bc4615",
+      "official": false,
+      "lastUpdated": "2026-12-09"
+    },
+    {
       "id": "last-of-us",
       "name": "The Last of Us",
       "version": "1.0.1",

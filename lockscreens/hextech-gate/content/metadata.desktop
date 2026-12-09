@@ -1,0 +1,9 @@
+[SddmGreeterTheme]
+Name=Hextech Gate
+Description=A brass hexcore lock with a reactive hexite crystal
+Author=Braine-Ded
+Version=1.0.0
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6

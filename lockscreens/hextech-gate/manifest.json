@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "hextech-gate",
+  "category": "lockscreens",
+  "version": "1.0.0",
+  "destination": "qylock/themes/hextech-gate",
+  "files": [
+    {
+      "source": "LICENSE",
+      "destination": "LICENSE",
+      "mode": "0644",
+      "size": 1226,
+      "sha256": "10d2bb6a8cb1acf0056f3d5b3c54396b7247498cff6a7635a3b16974a1848e75",
+      "install": true
+    },
+    {
+      "source": "PROVENANCE.txt",
+      "destination": "PROVENANCE.txt",
+      "mode": "0644",
+      "size": 848,
+      "sha256": "1d21fac19440e26dfa80b431e8a3e9fb706c0fdb34ee5c2db91952835d3cff52",
+      "install": true
+    },
+    {
+      "source": "assets/preview.webp",
+      "destination": "preview.webp",
+      "mode": "0644",
+      "size": 1722964,
+      "sha256": "cd80fb73b97d10aff5c41eb56991d0ed396f1ba7952c2c79f81881e03c083479",
+      "install": false
+    },
+    {
+      "source": "assets/shot-1.png",
+      "destination": "shot-1.png",
+      "mode": "0644",
+      "size": 2395063,
+      "sha256": "852dbe5bb6ed08e402bd5e772ac0f1b50370355ec286378289430674d991b271",
+      "install": false
+    },
+    {
+      "source": "assets/shot-2.png",
+      "destination": "shot-2.png",
+      "mode": "0644",
+      "size": 2393049,
+      "sha256": "8d47cbe6681543e24128e9a4f62a314aa0637de98812bf621d5878d4ecbba9bd",
+      "install": false
+    },
+    {
+      "source": "README.md",
+      "destination": "README.md",
+      "mode": "0644",
+      "size": 1848,
+      "sha256": "2480b4acb86a0b192ff1097bfcdabf58e53cea0f9e8ec1d3c3ae3ef35c058043",
+      "install": true
+    },
+    {
+      "source": "content/DecoCorner.qml",
+      "destination": "DecoCorner.qml",
+      "mode": "0644",
+      "size": 2705,
+      "sha256": "8de7d3c02eca5049e5dfb539907c2858e93321492d67c75edddfe1b5c2fb2698",
+      "install": true
+    },
+    {
+      "source": "content/GoldText.qml",
+      "destination": "GoldText.qml",
+      "mode": "0644",
+      "size": 1297,
+      "sha256": "2cbabb27e89abb9215b6efb7ecf194c83d1c34245284725620ef3a21340721b3",
+      "install": true
+    },
+    {
+      "source": "content/HexCore.qml",
+      "destination": "HexCore.qml",
+      "mode": "0644",
+      "size": 23326,
+      "sha256": "eedb1c623b9cfddfd7cb6249278141535a407ca2c496dd1f02267130f79fd9ac",
+      "install": true
+    },
+    {
+      "source": "content/Main.qml",
+      "destination": "Main.qml",
+      "mode": "0644",
+      "size": 33765,
+      "sha256": "c43ead97b9488939724dd3ccff4de1cddf5141d992f909de6382b51a3d7809e4",
+      "install": true
+    },
+    {
+      "source": "content/PowerButton.qml",
+      "destination": "PowerButton.qml",
+      "mode": "0644",
+      "size": 2521,
+      "sha256": "dc861309291f337a47cafa85683603d4700088ca6d3460c8230043f6a6a1710b",
+      "install": true
+    },
+    {
+      "source": "content/font/Cinzel.ttf",
+      "destination": "font/Cinzel.ttf",
+      "mode": "0644",
+      "size": 125468,
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "install": true
+    },
+    {
+      "source": "content/font/OFL-Cinzel.txt",
+      "destination": "font/OFL-Cinzel.txt",
+      "mode": "0644",
+      "size": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+      "install": true
+    },
+    {
+      "source": "content/font/OFL-Spectral.txt",
+      "destination": "font/OFL-Spectral.txt",
+      "mode": "0644",
+      "size": 4392,
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98",
+      "install": true
+    },
+    {
+      "source": "content/font/Spectral-Regular.ttf",
+      "destination": "font/Spectral-Regular.ttf",
+      "mode": "0644",
+      "size": 261088,
+      "sha256": "c89021dc20720c8d0dcf40b0b2f6e00c13665fa8041717f581396f51b8c78f5d",
+      "install": true
+    },
+    {
+      "source": "content/font/Spectral-SemiBold.ttf",
+      "destination": "font/Spectral-SemiBold.ttf",
+      "mode": "0644",
+      "size": 273068,
+      "sha256": "5f86915a744832ecf6e4a17ab04bea091b9fa992ef5164ff65ae34c1da2fe94b",
+      "install": true
+    },
+    {
+      "source": "content/metadata.desktop",
+      "destination": "metadata.desktop",
+      "mode": "0644",
+      "size": 203,
+      "sha256": "d82ab723aab0d0d4a59b6ae3375497ba8e02103dbe584b4a1b9981e92232679b",
+      "install": true
+    },
+    {
+      "source": "content/shaders/goldtext.frag",
+      "destination": "shaders/goldtext.frag",
+      "mode": "0644",
+      "size": 1001,
+      "sha256": "028aa25118de84eb927c7b4555ba6e4de2ff81aa20fd4089a779c21a2d576078",
+      "install": true
+    },
+    {
+      "source": "content/shaders/goldtext.frag.qsb",
+      "destination": "shaders/goldtext.frag.qsb",
+      "mode": "0644",
+      "size": 2603,
+      "sha256": "4c9dcb7634fd5d341034a961a31356947a33cf84df0e26f8b2798762e358b5fc",
+      "install": true
+    },
+    {
+      "source": "content/shaders/hexfield.frag",
+      "destination": "shaders/hexfield.frag",
+      "mode": "0644",
+      "size": 5060,
+      "sha256": "dc19f9d878e443dca7ef5ed1de3e3f2946ac5781a6f875027246b07ef1e1b866",
+      "install": true
+    },
+    {
+      "source": "content/shaders/hexfield.frag.qsb",
+      "destination": "shaders/hexfield.frag.qsb",
+      "mode": "0644",
+      "size": 9064,
+      "sha256": "750692c89d77dcfb1453baf681b6b1f8776696bbf51525b2e8e9d00d21293a61",
+      "install": true
+    },
+    {
+      "source": "content/spark.png",
+      "destination": "spark.png",
+      "mode": "0644",
+      "size": 1575,
+      "sha256": "c709dbb08626ec11b176b66da878f5c6c238e0330b46cfc50c47030cdc505a6a",
+      "install": true
+    },
+    {
+      "source": "content/theme.conf",
+      "destination": "theme.conf",
+      "mode": "0644",
+      "size": 50,
+      "sha256": "96dcd24db6fcb6ab758d54d3873582caa31de3d7bc138541a1ad00d0628748bd",
+      "install": true
+    }
+  ]
+}
